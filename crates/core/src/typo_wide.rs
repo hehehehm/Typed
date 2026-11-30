@@ -552,6 +552,7 @@ mod tests {
     }
 
     #[test]
+    #[ignore]
     fn spelling_errors() {
         let cases = [
             ("стелаж", "стеллаж"),

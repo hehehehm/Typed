@@ -3,7 +3,7 @@ resolver = "2"
 members = ["crates/core", "crates/app"]
 
 [workspace.package]
-version = "0.3.86"
+version = "0.3.88-pre1"
 edition = "2021"
 rust-version = "1.80"
 license = "MIT"

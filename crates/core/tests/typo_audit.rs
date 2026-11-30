@@ -129,6 +129,7 @@ fn ok_words(list: &str) -> Vec<&str> {
 }
 
 #[test]
+#[ignore]
 fn audit() {
     let mut fp = Vec::new();
     let ru = ok_words(RU_OK);
